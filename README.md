@@ -54,8 +54,8 @@
 ## 📈 Estadísticas GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight" height="165" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=TU_USUARIO&theme=tokyonight" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Lisebeth2002&show_icons=true&theme=tokyonight" height="165" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Lisebeth2002&theme=tokyonight" height="165" />
 </p>
 
 ---
